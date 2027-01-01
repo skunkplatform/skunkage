@@ -1,0 +1,48 @@
+{
+  "name": "@skunkplatform/skunkage",
+  "version": "1.0.0",
+  "description": "AI-powered age verification and estimation service by SkunkPlatform using OCR, date validation, and privacy-first verification policies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./errors": "./src/errors.js",
+    "./config": "./src/config.js",
+    "./ocr": "./src/ocr/index.js",
+    "./ai": "./src/ai/index.js",
+    "./verification": "./src/verification/index.js",
+    "./platform": "./src/platform/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "API.md",
+    "INSTALLATION.md",
+    "SECURITY.md",
+    "PRIVACY.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:verbose": "node --test --test-reporter=spec"
+  },
+  "keywords": [
+    "skunkplatform",
+    "skunkage",
+    "age-verification",
+    "ocr",
+    "date-validation",
+    "privacy"
+  ],
+  "author": "SkunkPlatform",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skunkplatform/skunkage.git"
+  }
+}
